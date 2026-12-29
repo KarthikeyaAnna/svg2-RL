@@ -1,0 +1,26 @@
+{
+ "id": "M1",
+ "title": "Final model: last stage from the Step 3 weights with the fixes; sealed benchmark decode",
+ "kind": "train",
+ "arm": "SG",
+ "init": "step3",
+ "backbone": null,
+ "train_ids": "core/data/train_ids_M.json",
+ "env": {},
+ "decodes": [
+  {
+   "name": "dev",
+   "roles": [
+    "devc",
+    "dev",
+    "devf",
+    "vidor",
+    "vidor_s",
+    "vidvrd",
+    "pvsgtr"
+   ],
+   "env": {}
+  }
+ ],
+ "sealed_bench": true
+}
